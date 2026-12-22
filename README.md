@@ -2,6 +2,8 @@
 
 An analysis of every MBTA bus timepoint in 2025, testing whether buses serving lower income and car-free neighborhoods run less reliably than buses serving wealthier, car-owning areas.
 
+**[Read the interactive StoryMap](https://storymaps.arcgis.com/stories/fd14225818574cd8917f90d8b4a57ae4)** for the full story with maps and a stop-by-stop explorer.
+
 ![Map of 2025 MBTA bus on-time rates at timepoint stops over the share of households without a car](figures/map_bus_reliability.png)
 
 *Map made in ArcGIS Pro. [PDF version](figures/map_bus_reliability.pdf)*
@@ -181,5 +183,4 @@ data/processed/  cleaned outputs and GIS layers (gitignored)
 - [x] Passenger-weighted reliability by car ownership and income
 - [x] Main map in ArcGIS Pro: reliability by stop over car-free households
 - [x] Hot spot map in ArcGIS Pro, replicated in Python
-- [ ] StoryMap
-- [ ] Public write-up
+- [x] [StoryMap](https://storymaps.arcgis.com/stories/fd14225818574cd8917f90d8b4a57ae4)
